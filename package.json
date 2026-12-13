@@ -1,0 +1,30 @@
+{
+  "name": "event-ticket-booking-system-root",
+  "version": "1.0.0",
+  "description": "Full-Stack Event Ticket Booking System (Incubyte TDD Kata Assessment)",
+  "scripts": {
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:build": "npm --prefix backend run build",
+    "backend:start": "npm --prefix backend run start",
+    "backend:seed": "npm --prefix backend run seed",
+    "backend:test": "npm --prefix backend test",
+    "backend:coverage": "npm --prefix backend run test:coverage",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:preview": "npm --prefix frontend run preview",
+    "test": "npm --prefix backend test",
+    "test:coverage": "npm --prefix backend run test:coverage",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build"
+  },
+  "keywords": [
+    "tdd",
+    "kata",
+    "event-ticket-booking",
+    "react",
+    "typescript",
+    "express",
+    "sqlite"
+  ],
+  "author": "Incubyte Candidate",
+  "license": "MIT"
+}
